@@ -1,0 +1,19 @@
+.DS_Store
+.RData
+.Rhistory
+.Rproj.user/
+Rplots.pdf
+
+# Third-party papers: kept locally for auditing, not redistributed
+lit/papers/
+lit/static
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
