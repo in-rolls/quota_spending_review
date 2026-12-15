@@ -1,0 +1,65 @@
+key: dunningNilekani2013
+label: Dunning & Nilekani (2013)
+pdf: null
+pdf_version: 'American Political Science Review 107(1): 35-56 (2013); Online Appendix Table A15 (p. 19)'
+notes: null
+audit_notes: |-
+  Primary topic is SC/ST caste reservations across Karnataka, Rajasthan, and
+  Bihar, but p. 47 fn. 50 and Online Appendix Table A15 (p. 19) report
+  supplementary intent-to-treat estimates for women's GP president reservations
+  among female survey respondents in Rajasthan and Bihar (plus Karnataka for
+  the broader council job/benefit item).
+  Referee points:
+  (1) Table A15 compares unweighted village-council-level means pooled across
+  Rajasthan and Bihar, without block or caste-stratum fixed effects.
+  (2) Footnote 27 of the published article flags president-gender covariate
+  imbalance in Bihar (consistent with pre-treatment MNREGA spending imbalance
+  in Bihar under non-random population-ordered quota rotation).
+  (3) Only 1 of 4 female-respondent outcomes in Table A15 is statistically
+  significant: self-reported MGNREGA employment (+8.2 pp, SE 2.7 pp; 24.3% vs
+  16.1%). The other three outcomes are null: received a job or benefit from the
+  village council (+1.7 pp, SE 1.9), received benefits from any government
+  scheme (+3.4 pp, SE 3.6), and perceived council spending priorities matching
+  own priorities (-0.4 pp, SE 2.6).
+  (4) Outcome is individual survey self-report of MGNREGA benefit receipt, not
+  administrative MNREGA muster rolls or completed works.
+summary:
+  sample:
+    value: Surveyed GPs in Rajasthan and Bihar (plus Karnataka for council benefit item)
+    status: confirmed
+    source: p. 47 fn. 50; Online Appendix Table A15 (p. 19)
+    note: Unweighted GP-level means for female survey respondents.
+  location:
+    value: Rajasthan, Bihar (and Karnataka for one item)
+    status: confirmed
+    source: Online Appendix Table A15 (p. 19)
+    note: null
+  years:
+    value: 2005-2010 reservation cycles (surveyed 2009)
+    status: confirmed
+    source: p. 35; Online Appendix Table A15
+    note: null
+  kind_of_data_for_outcomes:
+    value: Survey self-reports (female respondents)
+    status: confirmed
+    source: Online Appendix Table A15 (p. 19)
+    note: null
+  number_of_outcomes:
+    value: '4'
+    status: confirmed
+    source: Online Appendix Table A15 (p. 19)
+    note: Four female-respondent outcomes reported in Table A15.
+  outcomes:
+    value: |-
+      MGNREGA employment receipt (female respondents, Rajasthan & Bihar).
+      Received a job or benefit from village council (includes Karnataka).
+      Received benefits from any government scheme.
+      Perceived council spending priorities matching own priorities.
+    status: confirmed
+    source: Online Appendix Table A15 (p. 19)
+    note: null
+  results:
+    value: 'Women in reserved GPs report higher MGNREGA employment (+8.2 pp, SE 2.7 pp; 24.3% vs 16.1%), but null effects on village council jobs/benefits (+1.7 pp, SE 1.9), any government scheme (+3.4 pp, SE 3.6), and perceived priority alignment (-0.4 pp, SE 2.6).'
+    status: confirmed
+    source: p. 47 fn. 50; Online Appendix Table A15 (p. 19)
+    note: null
