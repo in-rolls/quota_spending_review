@@ -1,0 +1,46 @@
+"outcome","column","printed","possible_odds_ratio"
+"Vote","F1",7.157,TRUE
+"Attendance","F1",2.22,TRUE
+"Issues raised","F1",1.366,TRUE
+"Politically active","F1",1.443,TRUE
+"Engagement","F1",1.748,TRUE
+"Met official","F1",1.228,TRUE
+"Gets information","F1",1.351,TRUE
+"Knows name","F1",0.824,TRUE
+"Rights awareness","F1",1.531,TRUE
+"Conversation","F1",0.893,TRUE
+"Questions answered","F1",1.555,TRUE
+"Rights fulfilled","F1",0.828,TRUE
+"GP satisfaction","F1",1.28,TRUE
+"Unity","F1",1.008,TRUE
+"Unity improvement","F1",2.004,TRUE
+"Vote","F2",3.177,TRUE
+"Attendance","F2",3.495,TRUE
+"Issues raised","F2",0.934,TRUE
+"Politically active","F2",0.756,TRUE
+"Engagement","F2",-1.599,FALSE
+"Met official","F2",0.713,TRUE
+"Gets information","F2",0.669,TRUE
+"Knows name","F2",0.935,TRUE
+"Rights awareness","F2",0.737,TRUE
+"Conversation","F2",0.767,TRUE
+"Questions answered","F2",0.823,TRUE
+"Rights fulfilled","F2",1.112,TRUE
+"GP satisfaction","F2",0.686,TRUE
+"Unity","F2",1.141,TRUE
+"Unity improvement","F2",0.681,TRUE
+"Vote","F3",3.234,TRUE
+"Attendance","F3",1.745,TRUE
+"Issues raised","F3",1.506,TRUE
+"Politically active","F3",1.195,TRUE
+"Engagement","F3",1.253,TRUE
+"Met official","F3",0.785,TRUE
+"Gets information","F3",1.003,TRUE
+"Knows name","F3",0.775,TRUE
+"Rights awareness","F3",1.116,TRUE
+"Conversation","F3",0.477,TRUE
+"Questions answered","F3",1.429,TRUE
+"Rights fulfilled","F3",0.901,TRUE
+"GP satisfaction","F3",1.651,TRUE
+"Unity","F3",0.858,TRUE
+"Unity improvement","F3",1.068,TRUE
