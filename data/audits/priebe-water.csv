@@ -1,0 +1,13 @@
+outcome,model,baseline,leader1,participation1,leader2,participation2
+Improved water,L,0.583,0.586,0.792,0.615,1.026
+Ration shop,L,0.011***,0.011***,0.867,0.010***,1.422**
+Water satisfaction,OL,0.583*,0.586*,0.792**,0.615*,1.026
+Road satisfaction,OL,0.966,1.001,0.760**,1.508,0.896
+Shop satisfaction,OL,1.006,1.014,0.988,1.517*,0.947
+Welfare satisfaction,OL,0.653**,0.560***,1.655**,0.557**,1.910**
+Employment satisfaction,OL,1.033,1.418,0.492*,1.273,1.101
+Water improvement,L,0.743,0.743,1.194,1.599,1.265**
+Road improvement,L,0.521**,0.565***,1.716**,0.741,1.365**
+Shop improvement,L,0.545**,0.566***,2.162**,0.551,1.452**
+Welfare improvement,L,1.749*,1.353*,2.619**,1.679,1.812**
+Employment improvement,L,1.827**,1.293***,1.931**,1.328**,1.131
