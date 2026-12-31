@@ -1,0 +1,13 @@
+test_that("district overlap limits the direct household comparison", {
+  s <- read_result("complaint_support")
+  d <- read_result("complaint_direct")
+  m <- read_result("complaint_models")
+  expect_equal(s$both_female, 2)
+  expect_equal(s$all_four, s$both_female)
+  expect_equal(d$respondents, c(4, 3))
+  expect_equal(d$approached_pradhan_women, c(1, 1))
+  expect_equal(m$n, c(440, 440, s$respondents_all_four))
+  b <- subset(read_result("sanitation"), exhibit == 4 & outcome == "Muslim" & comparison == "18 and older")
+  expect_equal(m$estimate[1], b$estimate)
+  expect_equal(round(m$estimate[2], 4), .0324)
+})
