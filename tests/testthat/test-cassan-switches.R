@@ -1,0 +1,10 @@
+test_that("reservation histories distinguish direct switches from caste changes", {
+  h <- read_result("cassan_histories")
+  expect_equal(sum(h$n * h$periods), 270)
+  expect_equal(sum(h$n[h$women == 1 & h$caste == 0 & h$periods == 2]), 28)
+  p <- read_result("cassan_preferences")
+  direct <- subset(p, label == "Open to women or reverse")
+  expect_equal(direct$n, 28 * 2 * 6)
+  expect_equal(direct$districts, 22)
+  expect_equal(sum(h$n[h$periods == 1]), 66)
+})
