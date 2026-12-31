@@ -1,0 +1,10 @@
+test_that("two calculations recover the same full-sample bank estimate", {
+  support <- read_result("bhalotra_support")
+  expect_equal(sum(support$districts[support$values > 1]), 4)
+  omit <- subset(read_result("bhalotra_omissions"), outcome == "bank_source")
+  expect_equal(omit$n[is.na(omit$omitted)] - omit$n[omit$omitted %in% 1332], 8)
+  full <- subset(omit, is.na(omitted))
+  check <- subset(read_result("bhalotra_margin_controls"), degree == 3)
+  expect_equal(full$estimate, check$bank, tolerance = 1e-6)
+  expect_lt(full$first_stage * omit$first_stage[omit$omitted %in% 1332], 0)
+})
