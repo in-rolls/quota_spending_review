@@ -54,3 +54,5 @@ Coded data live in `lit/coding/<key>.yaml`, following `lit/coding/BRIEF.md`. The
 ## Replication audits
 
 The [study register](data/replication_sources.csv) tracks data access for every review entry. The [audit note](notes/replication.md) compares published estimates with reruns and identifies where only a different sample or outcome was available. Follow the [archive import instructions](notes/replication.md#acquisition-and-reruns), run `make replicate` with the listed sister inputs and then `make check`. These checks are separate from rebuilding the manuscript.
+
+[Browse the 27 original audit discussions by paper](notes/replication_index.md).
