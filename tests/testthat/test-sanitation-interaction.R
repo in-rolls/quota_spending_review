@@ -1,0 +1,10 @@
+test_that("the interaction compares the two household contrasts", {
+  x <- subset(read_result("sanitation"), exhibit == "4" & outcome == "Muslim")
+  effect <- setNames(x$estimate, x$comparison)
+  expect_equal(effect[["female head"]] - effect[["male head"]], effect[["18 and older"]])
+  expect_equal(round(effect[["female head"]], 3), .158)
+  expect_lt(x$lower[x$comparison == "female head"], 0)
+  cells <- subset(read_result("complaints"), religion == "Muslim")
+  expect_equal(sum(cells$respondents), 440)
+  expect_equal(cells$respondents[cells$headfemale == 1 & cells$womenreserved == 1], 17)
+})
