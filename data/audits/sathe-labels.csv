@@ -1,0 +1,8 @@
+row,group,mean_a,sd_a,n_a,mean_b,sd_b,n_b,journal_significant,working_paper_significant
+1,All printed,39.81,17.12,220,36.78,15.90,320,TRUE,TRUE
+1,All implied,39.81,17.12,320,36.78,15.90,320,TRUE,TRUE
+2,2005,45.64,16.23,220,39.54,16.57,220,TRUE,TRUE
+3,2007,26.99,10.97,100,30.72,12.37,100,TRUE,TRUE
+4,Across years,42.64,16.65,440,28.86,11.81,200,TRUE,TRUE
+5,Male leaders,39.54,16.57,220,30.7,12.3,100,FALSE,TRUE
+6,Female leaders,45.64,16.23,220,26.99,10.97,100,TRUE,TRUE
