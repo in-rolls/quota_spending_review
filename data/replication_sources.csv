@@ -1,0 +1,25 @@
+study,status,module,source_family,lead,remaining_input
+banRao2008,not located,,South India Panchayat Survey,https://doi.org/10.1086/533551,106-council reservation file and paired village appraisals
+bardhanMookherjeeParra2005,not located,,West Bengal 89 villages,lit/papers/bardhan_mookherjee_parra_2005_wp.pdf,Council bank and block records by term for 57 councils
+bardhanMookherjeeParra2010,not located,,West Bengal 89 villages,https://doi.org/10.2202/1948-1837.1025,Household targeting survey and reservation history in the same villages
+beamanEtAl2011,partial,birbhum,Birbhum and Millennial,https://doi.org/10.7910/DVN/O3UKFO,Meeting transcripts and linked Millennial Survey for other tables
+bhalotraClotsFigueras2014,partial,bhalotra,State elections and NFHS-2,https://doi.org/10.3886/E114855V1,ICPSR 114855 V1 imported. State legislators outside village scope
+boseDas2018,reanalysis,uttar_pradesh,UP elections and NREGA,https://doi.org/10.7910/DVN/ZHF9WC,Published 5850-council linkage and annual demand definition
+brownMitraSingh2025,balance only,sepri,SEPRI,lit/papers/brown_mitra_singh_2025_wp.pdf,Groundwater linkage to Central Ground Water Board wells and final village controls
+cassanVandewalle2021,constructed data,cassan_vandewalle,REDS 2006,https://doi.org/10.3886/E130324,ICPSR 130324 V1.1 imported. Underlying REDS and Lokniti records omitted by depositors
+chattopadhyayDuflo2004,partial,birbhum,Birbhum,https://dspace.mit.edu/entities/product/a914f8c8-fc81-49fb-9dd1-c1e89fb3f450,Udaipur hamlet data and original Table V aggregation code
+chaturvediDasMahajan2025,partial,sanitation,SQUAT and REDS and SBM,https://doi.org/10.7910/DVN/Z6RRUE,Household beneficiary file and Stata code in archive 7677114. Dataverse HTTP 429
+das2015TownHall,restricted source,,REDS 2006,https://adfdell.pstc.brown.edu/arisreds_data/readme.txt,Meeting participation and governance modules plus author sample
+deiningerJinNagarajan2012,restricted source,,REDS 2006,https://adfdell.pstc.brown.edu/arisreds_data/readme.txt,Confirm survey vintage and obtain individual assessments and council histories for both versions
+deiningerJinNagarajanSingh2022,reanalysis,sepri,SEPRI,lit/papers/deininger_jin_nagarajan_singh_2022_jds_manuscript.pdf,190-village employment sample and author controls
+deiningerNagarajanSingh2020,reanalysis,sepri,SEPRI,lit/papers/deininger_nagarajan_singh_2020_jce.pdf,163-village job card sample and author controls
+dufloTopolova2004,not located,,Millennial,https://poverty-action.org/sites/default/files/publications/unappreciated.pdf,PAC Millennial Survey with council reservation linkage also used by Beaman
+dunningNilekani2013,broken link,,Three-state council survey,https://www.thaddunning.com/data/india,Appendix A15 respondent file and weights. Local test zip contains HTML
+gajwaniZhang2015,not located,,Tamil Nadu IFPRI-TNAU,https://doi.org/10.1093/wber/lhu001,144 councils in 12 blocks with baseline and follow-up
+nilekani2010,not located,,Karnataka lottery,https://www.thaddunning.com/wp-content/uploads/2012/12/Janhavi-Nilekani-Economics-Senior-Essay.pdf,1810 marginal lottery councils and 2005-07 outcomes
+pakhtigianPattanayak2024,not located,,Sanitation game,https://lib.icimod.org/records/eqy36-ety87,Participant rounds and assignment for 69 villages. ICIMOD PDF is the same preview. Outside quota scope
+pathakMacours2017,missing linkage,,Young Lives,https://www.younglives.org.uk/using-our-data,Anonymized election linkage for 59 Andhra Pradesh villages per page 749 footnote 7
+priebe2017,not located,,Sangli 2008,https://doi.org/10.1080/13600818.2017.1298740,640 women in 32 councils and separate leader sex and reservation indicators
+raabeSekherBirner2009,not located,,Karnataka 2006,https://ideas.repec.org/p/fpr/ifprid/878.html,80 councils with household and council member interviews plus fiscal records
+rajaramanGupta2008,not located,,Four-state spending survey,https://doi.org/10.1108/17538251211268053,780-council budget and reservation data for published 2012 version
+satheEtAl2013,not located,,Sangli 2008,https://www.jstor.org/stable/23391421,Shared survey with Priebe plus matched pairs

@@ -17,3 +17,6 @@ lit/static
 *.fls
 *.out
 *.synctex.gz
+
+# Third-party replication archives and microdata
+/data/replication/

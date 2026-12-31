@@ -50,3 +50,7 @@ Coded data live in `lit/coding/<key>.yaml`, following `lit/coding/BRIEF.md`. The
 - **One estimate per study and outcome family:** the preferred specification in the latest version.
 - **Out of scope for pooling:** Bhalotra & Clots-Figueras (state legislators), Pakhtigian & Pattanayak (a lab game), and Brown et al. (interaction-only estimates).
 - **Preference gaps are plotted, not pooled,** because the shares measure different things.
+
+## Replication audits
+
+The [study register](data/replication_sources.csv) tracks data access for every review entry. The [audit note](notes/replication.md) compares published estimates with reruns and identifies where only a different sample or outcome was available. Follow the [archive import instructions](notes/replication.md#acquisition-and-reruns), run `make replicate` with the listed sister inputs and then `make check`. These checks are separate from rebuilding the manuscript.

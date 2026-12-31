@@ -1,0 +1,5 @@
+"study","exhibit","outcome","comparison","published","paper_se","paper_n","estimate","se","n","baseline","exposed","lower","upper"
+"brownMitraSingh2025","C.1","Reservation per km to secondary school","unadjusted balance",0.04,0.009,161,0.0283330288026196,0.00858888892446979,177,,,0.011381890586944,0.0452841670182951
+"deiningerNagarajanSingh2020","3","Job card","within state",0.012,0.038,69206,0.0744519952277213,0.0377737776704295,50871,,,-0.000430113454852082,0.149334103910295
+"deiningerJinNagarajanSingh2022","2A","Any work","within state",0.027,0.01,66362,0.0297047465236431,0.0129930576069688,35501,,,0.00389563372711524,0.055513859320171
+"deiningerJinNagarajanSingh2022","2A","NREGS work","within state",0.063,0.019,66362,0.0530655783902001,0.0347907949945031,35859,,,-0.0160420619709425,0.122173218751343
