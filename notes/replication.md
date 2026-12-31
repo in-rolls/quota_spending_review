@@ -37,7 +37,7 @@ Rscript --vanilla scripts/import_bhalotra.R
 
 [Cassan and Vandewalle](https://doi.org/10.3886/E130324) uses ICPSR_130324-V1.1.zip. [Bhalotra and Clots-Figueras](https://doi.org/10.3886/E114855V1) uses 114855-V1.zip. The [village questionnaire](https://microdata.worldbank.org/catalog/1405/download/24487) is documentation. Its SHA-256 is 17d812831ed1d7618d31f795d1c9d169382e1afd54294fcad292471c68142a42.
 
-The quota_sanitation repository already contains Chaturvedi analyses including spending and pretrends. Its extracts support the checks here. The [full archive](https://doi.org/10.7910/DVN/Z6RRUE) would help trace the original variance calculation and household receipt model.
+The quota_sanitation repository already contains Chaturvedi analyses including spending and pretrends. Its extracts support the checks here. The [original Stata scripts](https://github.com/in-rolls/quota_sanitation/tree/775d9c6cecbb26850613f8a247acff09ee2e047d/code) remain in Git history. The sister repository also preserves household calibration and sensitivity results. Recomputing these from household records requires `SBM beneficiaries with gp details compressed.dta` from the [full archive](https://doi.org/10.7910/DVN/Z6RRUE).
 
 For the rest, the largest shared leads are the Millennial Survey plus reservation matches, the Sangli survey, and the earlier REDS modules. The later SEPRI files cannot substitute for the earlier survey.
 
