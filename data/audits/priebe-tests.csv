@@ -1,0 +1,12 @@
+service,total,female,male,p
+Electricity,.58,.60,.57,.79
+Water source,.78,.76,.79,.17
+Drainage,.63,.61,.64,.23
+Bus stop,.50,.49,.52,.24
+Road,.71,.69,.73,.11
+Ration shop,.71,.67,.75,.11
+Self help groups,.47,.51,.42,.99
+Childcare,.66,.68,.64,.84
+Welfare,.31,.34,.27,.37
+Employment,.40,.42,.38,.89
+Sanitation,.68,.70,.66,.12
