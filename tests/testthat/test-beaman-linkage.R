@@ -1,0 +1,10 @@
+test_that("the Birbhum join reproduces printed Beaman coefficients and uncertainty", {
+  x <- read_result("birbhum")
+  rows <- subset(x, study == "beamanEtAl2011" & comparison != "AA0_2b" & !is.na(published))
+  expect_equal(nrow(rows), 17L)
+  expect_equal(rows$n, rows$paper_n)
+  expect_equal(round(rows$estimate, 3), rows$published)
+  expect_equal(round(rows$se, 3), rows$paper_se)
+  alt <- subset(x, outcome == "Tube well built" & comparison == "AA0_2b")
+  expect_equal(round(alt$estimate, 4), .1383)
+})
