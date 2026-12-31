@@ -1,0 +1,91 @@
+"panel","leader","outcome","total","a","b","n_a","n_b","implied","inconsistent"
+"3A","female","Vote",0.97,0.96,0.98,154,166,0.970375,FALSE
+"3A","female","Attendance",0.96,0.94,0.87,154,166,0.9036875,TRUE
+"3A","female","Issues",4.23,4.21,4.25,154,166,4.23075,FALSE
+"3A","female","Active",0.86,0.73,0.98,154,166,0.8596875,FALSE
+"3A","female","Engagement",0.78,0.6,0.94,154,166,0.776375,FALSE
+"3A","female","Met",0.89,0.99,0.8,154,166,0.8914375,FALSE
+"3A","female","Information",0.92,0.9,0.95,154,166,0.9259375,FALSE
+"3A","female","Knows name",0.29,0.25,0.33,154,166,0.2915,FALSE
+"3A","female","Rights",0.76,0.65,0.87,154,166,0.764125,FALSE
+"3A","female","Conversation",0.44,0.47,0.42,154,166,0.4440625,FALSE
+"3A","female","Questions",1.85,1.84,1.86,154,166,1.850375,FALSE
+"3A","female","Rights fulfilled",1.38,1.25,1.49,154,166,1.3745,FALSE
+"3A","female","GP satisfaction",2.33,2.24,2.42,154,166,2.333375,FALSE
+"3A","female","Unity",1.35,1.32,1.38,154,166,1.351125,FALSE
+"3A","female","Unity improved",0.53,0.53,0.53,154,166,0.53,FALSE
+"3A","male","Vote",0.9,0.87,0.92,148,172,0.896875,FALSE
+"3A","male","Attendance",0.9,0.86,0.83,148,172,0.843875,TRUE
+"3A","male","Issues",3.97,2.93,4.87,148,172,3.97275,FALSE
+"3A","male","Active",0.76,0.51,0.97,148,172,0.75725,FALSE
+"3A","male","Engagement",0.69,0.59,0.78,148,172,0.692125,FALSE
+"3A","male","Met",0.65,0.5,0.78,148,172,0.6505,FALSE
+"3A","male","Information",0.72,0.65,0.81,148,172,0.736,TRUE
+"3A","male","Knows name",0.23,0.21,0.25,148,172,0.2315,FALSE
+"3A","male","Rights",0.74,0.55,0.91,148,172,0.7435,FALSE
+"3A","male","Conversation",0.32,0.25,0.38,148,172,0.319875,FALSE
+"3A","male","Questions",1.7,1.4,1.92,148,172,1.6795,TRUE
+"3A","male","Rights fulfilled",1.29,1.18,1.39,148,172,1.292875,FALSE
+"3A","male","GP satisfaction",2.42,2.38,2.46,148,172,2.423,FALSE
+"3A","male","Unity",1.09,0.97,1.2,148,172,1.093625,FALSE
+"3A","male","Unity improved",0.41,0.34,0.47,148,172,0.409875,FALSE
+"3B","female","Vote",0.97,0.96,0.99,186,134,0.9725625,FALSE
+"3B","female","Attendance",0.96,0.71,0.83,186,134,0.76025,TRUE
+"3B","female","Issues",4.23,4.71,3.57,186,134,4.232625,FALSE
+"3B","female","Active",0.86,0.92,0.77,186,134,0.8571875,FALSE
+"3B","female","Engagement",0.78,0.88,0.63,186,134,0.7753125,FALSE
+"3B","female","Met",0.89,0.99,0.75,186,134,0.8895,FALSE
+"3B","female","Information",0.92,0.72,0.86,186,134,0.778625,TRUE
+"3B","female","Knows name",0.29,0.3,0.28,186,134,0.291625,FALSE
+"3B","female","Rights",0.76,0.84,0.66,186,134,0.764625,FALSE
+"3B","female","Conversation",0.44,0.42,0.47,186,134,0.4409375,FALSE
+"3B","female","Questions",1.85,1.87,1.81,186,134,1.844875,FALSE
+"3B","female","Rights fulfilled",1.38,1.41,1.32,186,134,1.3723125,FALSE
+"3B","female","GP satisfaction",2.33,2.4,2.25,186,134,2.3371875,FALSE
+"3B","female","Unity",1.35,1.29,1.44,186,134,1.3528125,FALSE
+"3B","female","Unity improved",0.53,0.55,0.5,186,134,0.5290625,FALSE
+"3B","male","Vote",0.9,0.92,0.87,172,148,0.896875,FALSE
+"3B","male","Attendance",0.9,0.63,0.96,172,148,0.782625,TRUE
+"3B","male","Issues",3.97,4.87,2.93,172,148,3.97275,FALSE
+"3B","male","Active",0.76,0.97,0.51,172,148,0.75725,FALSE
+"3B","male","Engagement",0.69,0.78,0.59,172,148,0.692125,FALSE
+"3B","male","Met",0.65,0.78,0.5,172,148,0.6505,FALSE
+"3B","male","Information",0.72,0.81,0.65,172,148,0.736,TRUE
+"3B","male","Knows name",0.23,0.25,0.21,172,148,0.2315,FALSE
+"3B","male","Rights",0.74,0.91,0.55,172,148,0.7435,FALSE
+"3B","male","Conversation",0.32,0.38,0.25,172,148,0.319875,FALSE
+"3B","male","Questions",1.7,1.92,1.4,172,148,1.6795,TRUE
+"3B","male","Rights fulfilled",1.29,1.39,1.18,172,148,1.292875,FALSE
+"3B","male","GP satisfaction",2.42,2.46,2.38,172,148,2.423,FALSE
+"3B","male","Unity",1.09,1.2,0.97,172,148,1.093625,FALSE
+"3B","male","Unity improved",0.41,0.47,0.34,172,148,0.409875,FALSE
+"A2","female","Vote",0.97,0.96,0.98,160,160,0.97,FALSE
+"A2","female","Attendance",0.96,NA,NA,160,160,NA,NA
+"A2","female","Issues",4.23,3.8,5.09,160,160,4.445,TRUE
+"A2","female","Active",0.86,0.76,1.06,160,160,0.91,TRUE
+"A2","female","Engagement",0.78,0.71,0.9,160,160,0.805,TRUE
+"A2","female","Met",0.89,0.86,0.93,160,160,0.895,FALSE
+"A2","female","Information",0.82,0.64,0.89,160,160,0.765,TRUE
+"A2","female","Knows name",0.29,0.22,0.42,160,160,0.32,TRUE
+"A2","female","Rights",0.76,0.71,0.87,160,160,0.79,TRUE
+"A2","female","Conversation",0.44,0.38,0.57,160,160,0.475,TRUE
+"A2","female","Questions",1.85,1.77,1.96,160,160,1.865,TRUE
+"A2","female","Rights fulfilled",1.38,1.29,1.57,160,160,1.43,TRUE
+"A2","female","GP satisfaction",2.33,2.23,2.54,160,160,2.385,TRUE
+"A2","female","Unity",1.35,1.18,1.7,160,160,1.44,TRUE
+"A2","female","Unity improved",0.53,0.5,0.58,160,160,0.54,FALSE
+"A2","male","Vote",0.9,0.91,0.88,160,160,0.895,FALSE
+"A2","male","Attendance",0.9,NA,NA,160,160,NA,NA
+"A2","male","Issues",3.97,3.69,4.55,160,160,4.12,TRUE
+"A2","male","Active",0.76,0.65,1,160,160,0.825,TRUE
+"A2","male","Engagement",0.69,0.6,0.88,160,160,0.74,TRUE
+"A2","male","Met",0.65,0.58,0.8,160,160,0.69,TRUE
+"A2","male","Information",0.92,0.89,1.47,160,160,1.18,TRUE
+"A2","male","Knows name",0.23,0.19,0.32,160,160,0.255,TRUE
+"A2","male","Rights",0.74,0.66,0.92,160,160,0.79,TRUE
+"A2","male","Conversation",0.32,0.22,0.52,160,160,0.37,TRUE
+"A2","male","Questions",1.7,1.54,1.97,160,160,1.755,TRUE
+"A2","male","Rights fulfilled",1.29,1.3,1.24,160,160,1.27,TRUE
+"A2","male","GP satisfaction",2.42,2.39,2.5,160,160,2.445,TRUE
+"A2","male","Unity",1.09,0.92,1.46,160,160,1.19,TRUE
+"A2","male","Unity improved",0.41,0.32,0.59,160,160,0.455,TRUE
