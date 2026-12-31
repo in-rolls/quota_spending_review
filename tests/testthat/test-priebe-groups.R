@@ -1,0 +1,10 @@
+test_that("priebe groups follows the printed comparison", {
+  x <- read_result("priebe-groups")
+  expect_equal(sum(x$inconsistent, na.rm = TRUE), 33)
+  expect_equal(sum(is.na(x$implied)), 2)
+  expect_true(all(x$n_a + x$n_b == 320))
+  expect_equal(max(x$b[x$outcome == "Information"]), 1.47)
+  w <- read_result("priebe-weights")
+  expect_equal(sum(w$matches[w$low_asset_count == 214]), 24)
+  expect_equal(sum(w$matches[w$low_asset_count == 160]), 4)
+})
