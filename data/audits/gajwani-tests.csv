@@ -1,0 +1,11 @@
+outcome,basic,se_basic,adjusted,se_adjusted
+Health,0.014,0.110,-0.104,0.164
+Schools,-0.693,0.187,-0.840,0.252
+Concrete road distance,0.078,0.044,0.106,0.062
+Bus trips,0.291,1.452,0.357,1.677
+Streetlights,-13.316,5.804,-4.291,7.982
+Public toilets,-0.244,0.281,0.121,0.371
+Common taps,15.448,9.975,17.938,13.279
+Borewells,0.139,0.599,0.423,0.733
+Household toilet connections,-48.621,28.273,-20.315,32.610
+Household drinking water connections,-50.379,20.667,-45.331,29.094
