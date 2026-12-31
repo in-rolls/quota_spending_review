@@ -8,7 +8,7 @@ boseDas2018,reanalysis,uttar_pradesh,UP elections and NREGA,https://doi.org/10.7
 brownMitraSingh2025,balance only,sepri,SEPRI,lit/papers/brown_mitra_singh_2025_wp.pdf,Groundwater linkage to Central Ground Water Board wells and final village controls
 cassanVandewalle2021,constructed data,cassan_vandewalle,REDS 2006,https://doi.org/10.3886/E130324,ICPSR 130324 V1.1 imported. Underlying REDS and Lokniti records omitted by depositors
 chattopadhyayDuflo2004,partial,birbhum,Birbhum,https://dspace.mit.edu/entities/product/a914f8c8-fc81-49fb-9dd1-c1e89fb3f450,Udaipur hamlet data and original Table V aggregation code
-chaturvediDasMahajan2025,partial,sanitation,SQUAT and REDS and SBM,https://doi.org/10.7910/DVN/Z6RRUE,Household beneficiary file and Stata code in archive 7677114. Dataverse HTTP 429
+chaturvediDasMahajan2025,partial,sanitation,SQUAT and REDS and SBM,https://doi.org/10.7910/DVN/Z6RRUE,Stata code in quota_sanitation commit 775d9c6. Household beneficiary file in archive 7677114 for fresh microdata runs
 das2015TownHall,restricted source,,REDS 2006,https://adfdell.pstc.brown.edu/arisreds_data/readme.txt,Meeting participation and governance modules plus author sample
 deiningerJinNagarajan2012,restricted source,,REDS 2006,https://adfdell.pstc.brown.edu/arisreds_data/readme.txt,Confirm survey vintage and obtain individual assessments and council histories for both versions
 deiningerJinNagarajanSingh2022,reanalysis,sepri,SEPRI,lit/papers/deininger_jin_nagarajan_singh_2022_jds_manuscript.pdf,190-village employment sample and author controls
