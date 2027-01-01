@@ -9,7 +9,7 @@ for (case in c("base", "five", "all")) {
   a <- read_parquet(file.path(root, "spending/data/up/mnrega_elex_up_05_10.parquet"))
   for (y in c(2005, 2010)) {
     test <- grepl("Female", a[[paste0("gp_res_status_fin_eng_", y)]])
-    print(c(case, y, sum(test != a[[paste0("women_reserved_", y)]])))
+    stopifnot(all(test == a[[paste0("women_reserved_", y)]]))
     a[[paste0("female_res_", y)]] <- test
   }
   if (case == "base") base <- a

@@ -48,10 +48,27 @@ for case in cases:
     assert len(rep) == 108 and rep.bootstrap_p.notna().sum() == 54
     mar = load("marriage/data/audit/receiving_estimates.csv")
     assert len(mar) == 76
+    keys = [
+        "state",
+        "period",
+        "sample",
+        "fixed_effects",
+        "outcome",
+        "contrast",
+        "variance",
+    ]
+    assert not rep.duplicated(keys).any()
+    rep = rep.sort_values(keys, ignore_index=True)
     if case == "base":
         base = rep
         archived = pd.read_csv("quota_representation/data/results/model_inference.csv")
-        pd.testing.assert_frame_equal(base.iloc[:, :24], archived.iloc[:, :24])
+        assert not archived.duplicated(keys).any()
+        archived = archived.sort_values(keys, ignore_index=True)
+        fields = list(
+            rep.columns.difference(["bootstrap_p", "bootstrap_low", "bootstrap_high"])
+        )
+        pd.testing.assert_frame_equal(base[fields], archived[fields])
+        assert base.bootstrap_p.isna().equals(archived.bootstrap_p.isna())
         diff = base.bootstrap_p - archived.bootstrap_p
         print("Max bootstrap difference", diff.abs().max())
         base.assign(archived_p=archived.bootstrap_p, change=diff).to_csv(
@@ -69,8 +86,12 @@ for case in cases:
             assert (src / f).read_bytes() == (
                 Path("quota_assignment/tabs") / f
             ).read_bytes()
+    paired = keys + ["bootstrap_seed", "bootstrap_B"]
+    pd.testing.assert_frame_equal(base[paired], rep[paired])
+    assert base.bootstrap_p.isna().equals(rep.bootstrap_p.isna())
     cut = (base.bootstrap_p.lt(0.05) != rep.bootstrap_p.lt(0.05)).sum()
     print(case, "crossings", cut)
+    assert cut == 0, "Update the reported bootstrap comparison"
     r = rep.query(
         'state=="up" and fixed_effects and sample=="full" '
         'and variance=="cluster" and period=="05_10"'

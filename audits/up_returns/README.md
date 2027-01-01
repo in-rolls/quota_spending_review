@@ -1,7 +1,7 @@
 # UP reservation sensitivity across five studies
 
 The headline estimates barely change. Data coverage changes more. In the
-2005–10 panel the broader reading admits 445 more councils. The number of
+2005–10 panel the broader reading contains a net 445 more councils. The number of
 districts where a test rejects independence of successive reservations
 at 5% falls from 12 of 55 to 10. These are unadjusted tests.
 
@@ -48,11 +48,11 @@ source manifests. It cannot identify consumers outside those checkouts.
 
 | Project | Input route and scope |
 |---|---|
-| quota_assignment | National master. Rebuilt UP histories, district and block contrasts, 1,000 simulations per transition and level, and SC/ST geography comparisons using both saved Census crosswalks. The optional Bayesian models have no published fitted baseline in this checkout and were outside the descriptive run. |
-| quota_elite_quality | National master, extras and candidates. Reran UP winner models, education bounds and the cross-setting meta-analysis. Held other settings fixed after fitting them once. Skipped the unrelated Mumbai deposit comparison. |
-| quota_representation | National coverage plus UP linkage panels. Reran all 15 main scripts including 9,999-draw bootstrap inference, pooling, horizons, balance and heterogeneity. Rebuilt geographic links in each scenario. Used saved Census covariates for unchanged places and the SHRUG Stata archive for added places, checking 100 overlapping codes. |
-| quota_spending | UP panels. Adapted the new column names using the representation repo's mapping, then regenerated the district name matches, design checks, main and Bose and Das regressions, and five longer-term tables. The local SHRUG reader patch is recorded. English-label and numeric indicators agreed on all matched observations. |
-| quota_marriage | Older pinned UP panels. Reran the polling-station treatment join, exposure, primary and secondary models and balance. Kept its own published geographic bridge and roll-derived cohorts. All 20,349 cohort councils matched and 31 changed 2005 status in the broad run. Raw elector files are absent. No newly eligible households were imputed. Kept Rajasthan's original four primary tests for the eight-test adjustment. |
+| [quota_assignment](https://github.com/in-rolls/quota_assignment/pull/2) | National master. Rebuilt UP histories, district and block contrasts, 1,000 simulations per transition and level, and SC/ST geography comparisons using both saved Census crosswalks. The optional Bayesian models have no published fitted baseline in this checkout and were outside the descriptive run. |
+| [quota_elite_quality](https://github.com/in-rolls/quota_elite_quality/pull/13) | National master, extras and candidates. Reran UP winner models, education bounds and the cross-setting meta-analysis. Held other settings fixed after fitting them once. Skipped the unrelated Mumbai deposit comparison. |
+| [quota_representation](https://github.com/in-rolls/quota_representation/pull/15) | National coverage plus UP linkage panels. Reran all 15 main scripts including 9,999-draw bootstrap inference, pooling, horizons, balance and heterogeneity. Rebuilt geographic links in each scenario. Used saved Census covariates for unchanged places and the SHRUG Stata archive for added places, checking 100 overlapping codes. |
+| [quota_spending](https://github.com/in-rolls/quota_spending/pull/14) | UP panels. Adapted the new column names using the representation repo's mapping, then regenerated the district name matches, design checks, main and Bose and Das regressions, and five longer-term tables. The local SHRUG reader patch is recorded. English-label and numeric indicators agreed on all matched observations. |
+| [quota_marriage](https://github.com/in-rolls/quota_marriage/pull/5) | Older pinned UP panels. Reran the polling-station treatment join, exposure, primary and secondary models and balance. Kept its own published geographic bridge and roll-derived cohorts. All 20,349 cohort councils matched and 31 changed 2005 status in the broad run. Raw elector files are absent. No newly eligible households were imputed. Kept Rajasthan's original four primary tests for the eight-test adjustment. |
 
 The UP branches of quota_governance, two_child_law and local_elections_entry
 use 2021. The UP replication in quota_spending_review uses Dunning and
@@ -74,10 +74,10 @@ assignment Census builds, archived marriage cohorts, the SHRUG 2.0 cache in the
 sibling data directory and the representation Census crosswalk. These
 inputs are necessary for a full replay. The comparison can be checked
 without downloading them using the aggregate tables in each study PR.
-The elite quality snapshot includes its proposed Delhi update in
+The elite quality snapshot includes the Delhi update in
 [PR 12](https://github.com/in-rolls/quota_elite_quality/pull/12).
 The scratch copy of the spending reader uses the included archive patch.
- [The replay script](code/replay.sh) collects the
+[The replay script](code/replay.sh) collects the
 commands for the recorded macOS checkouts in [versions.txt](code/versions.txt).
 It uses the UP Python environment, Rscript, the existing local Census and
 election caches, and the saved PR 19 output. Generate that output with
@@ -85,6 +85,6 @@ election caches, and the saved PR 19 output. Generate that output with
 local_elections_up if absent. From the directory containing the sibling
 projects, run `bash quota_spending_review/audits/up_returns/code/replay.sh`.
 It prints its fresh scratch directory and saves the tables in its results
-subdirectory. Some adapters extract code by line number at the pinned
+subdirectory. Use separate checkouts at the listed revisions. The script checks the SHA-256 digest of the printed links before applying changes. Some adapters extract code by line number at the pinned
 revision. Recheck them if the sources change. The consolidated wrapper was
 syntax checked. Each analysis ran separately before packaging.

@@ -34,7 +34,10 @@ for year in ["2005", "2010"]:
                     reserved_raw_cleaned_english=name,
                     gp_code=str(int(t["printed_code"])),
                 )
-            return up.seat_row(r, year, up.SEAT_FILES[year])
+            seat = up.seat_row(r, year, up.SEAT_FILES[year])
+            if t:
+                assert seat["gp_no"] == str(int(t["printed_code"]))
+            return seat
 
         got = pd.DataFrame(adapt(i, r) for i, r in enumerate(rows))
         for c, v in [

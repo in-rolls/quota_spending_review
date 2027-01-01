@@ -23,7 +23,12 @@ for file, sha in [
     assert hashlib.sha256((d / file).read_bytes()).hexdigest() == sha
 m = pd.read_parquet(d / "master.parquet")
 h = pd.read_parquet(d / "head.parquet").iloc[:103733]
-x = pd.read_parquet("local_elections_up/data/extracted/gp_pdf_links/links.parquet")
+links = Path("local_elections_up/data/extracted/gp_pdf_links/links.parquet")
+assert hashlib.sha256(links.read_bytes()).hexdigest() == (
+    "3d77873186f7d77b53316bdf998e2a461d502e24a03812319ed5ff45d9aee6f6"
+), "Printed seat links differ from the study snapshot"
+x = pd.read_parquet(links)
+assert x.election_gp_key.is_unique
 assert h.election_gp_key.tolist() == x.election_gp_key.tolist() and len(x) == 103733
 for a, b in zip(
     ["year", "district", "block", "winner", "reserved_woman"],
@@ -43,6 +48,7 @@ cat = x.printed_category.map(
 new = x.printed_reserved_woman.astype(float)
 old = m.reserved_woman[: len(x)]
 known = new.notna()
+assert known.sum() == 98150 and cat[known].notna().all()
 checked = x.election_gp_key.isin(
     [
         "up2005__row1539",
@@ -55,12 +61,8 @@ checked = x.election_gp_key.isin(
 assert checked.sum() == 5 and new[checked].ne(old[checked]).all()
 assert (known & old.notna() & old.ne(new)).sum() == 119
 assert (known & old.isna()).sum() == 745
-print(
-    "caste changes",
-    (
-        known & m.reserved_caste[: len(x)].notna() & cat.ne(m.reserved_caste[: len(x)])
-    ).sum(),
-)
+caste = m.reserved_caste[: len(x)]
+assert (known & caste.notna() & cat.ne(caste)).sum() == 59
 for case, use in [("base", known & False), ("five", checked), ("all", known)]:
     out = d / case
     out.mkdir(exist_ok=True)
