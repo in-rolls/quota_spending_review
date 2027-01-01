@@ -66,7 +66,9 @@ balance table match within numerical tolerance. All 108 representation
 estimates and standard errors match. Some baseline bootstrap draws yielded
 different results despite matching seed and draw counts. The largest absolute
 p-value difference is 0.00410. The replay writes these differences to `results/bootstrap_audit.csv`.
-Across the 54 bootstrap results, neither alternative changed which fresh
+Each bootstrap test appears in two rows because the table reports two
+standard errors. Five of 13 UP tests and none of 14 Rajasthan tests differ
+from the archive. Across the 27 tests, neither alternative changed which fresh
 baseline tests met the 5% threshold. The cause of the archived difference is open.
 
 The scripts ran in stages. For the recorded runs we used the existing

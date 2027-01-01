@@ -86,6 +86,11 @@ for case in cases:
             assert (src / f).read_bytes() == (
                 Path("quota_assignment/tabs") / f
             ).read_bytes()
+    tested = rep.dropna(subset=["bootstrap_p"])
+    assert (tested.groupby("bootstrap_seed").size() == 2).all()
+    assert (
+        len(tested.drop_duplicates(keys[:-1] + ["bootstrap_seed", "bootstrap_p"])) == 27
+    )
     paired = keys + ["bootstrap_seed", "bootstrap_B"]
     pd.testing.assert_frame_equal(base[paired], rep[paired])
     assert base.bootstrap_p.isna().equals(rep.bootstrap_p.isna())
