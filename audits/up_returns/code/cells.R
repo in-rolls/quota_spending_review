@@ -20,5 +20,6 @@ for (name in c("receiving_up", "parental_up", "receiving_stages_up")) {
   z <- a |>
     select(-any_of(setdiff(names(b), "lgd_gp_code"))) |>
     inner_join(b, by = "lgd_gp_code", relationship = "many-to-one")
+  stopifnot(nrow(z) == nrow(a))
   write_parquet(z, path)
 }
